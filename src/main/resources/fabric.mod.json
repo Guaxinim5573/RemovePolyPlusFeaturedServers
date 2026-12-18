@@ -11,7 +11,7 @@
 		"homepage": "https://guaxinim.online/",
 		"sources": "https://github.com/Guaxinim5573/RemovePolyPlusFeaturedServers"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/example_mod/icon.png",
 	"environment": "*",
 	"entrypoints": {
